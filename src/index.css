@@ -1472,6 +1472,7 @@ a.cert:hover .cert__badge {
   width: 440px;
   height: 320px;
   display: block;
+  container-type: inline-size;
 }
 .footer__folder {
   position: absolute;
@@ -1515,13 +1516,13 @@ a.cert:hover .cert__badge {
   background-image: repeating-linear-gradient(transparent 0 27px, #d6eaf8 27px 28px);
 }
 .footer__lettering {
-  font: 700 clamp(52px, 6vw, 70px) / 1 var(--font-hand);
+  font: 700 16cqw / 1 var(--font-hand);
   color: #1f5f8f;
   transform: rotate(-3deg);
 }
 .footer__tagline {
   margin-top: 6px;
-  font: italic 300 19px/1 var(--font-serif);
+  font: italic 300 4.3cqw/1 var(--font-serif);
   color: #3a7bab;
 }
 .footer__doodle {

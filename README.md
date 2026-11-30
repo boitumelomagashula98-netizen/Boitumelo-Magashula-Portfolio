@@ -51,7 +51,7 @@ Images live in `public/` and are referenced from the site root (`public/images/x
   The Tshwane Bus, Biometric and Timetable images are SVG mock-ups drawn from the Figma designs. Replace them with real screenshots and update `image:` in `content.js`.
 - **Social preview:** `public/og-image.jpg` (1200×630).
 - **Logo:** the BM monogram is a vector in [`src/components/Logo.jsx`](src/components/Logo.jsx). It uses `currentColor`, so set `--logo-color` to change it (black by default, `#fff` on dark surfaces).
-- **Favicon:** [`public/favicon.svg`](public/favicon.svg) uses the same path. It is black in a light browser theme and white in a dark one.
+- **Favicon:** [`public/favicon.svg`](public/favicon.svg) uses the same path. It is black in a light browser theme and white in a dark one. PNG/ICO fallbacks (`favicon.ico`, `favicon-32*.png`, `apple-touch-icon.png`) cover Safari, iOS and older browsers.
 
 Prefer **WebP** for photos. To convert, use [squoosh.app](https://squoosh.app) or run `npx sharp-cli -i photo.jpg -o photo.webp`.
 
@@ -62,8 +62,8 @@ Put your CV at `public/Boitumelo_Magashula_CV.pdf`. The **Download CV** button i
 ## Features
 
 - **Custom cursor:** a coral dot with a fading comet trail. It grows over links and shows a label ("Open live site ↗", "Send an email") over elements with `data-cursor-label="…"`. It only runs for a mouse. Touch and pen devices keep the normal cursor, and pressing Tab hands back the native cursor and focus rings.
-- **Hero:** the box flaps open and three photo cards rise out, then float.
-- **Pause animations:** the toggle in the header and under the hero freezes all motion and is remembered for the browser session. If the OS "reduce motion" setting is on, the site starts static.
+- **Hero:** the light-blue box flaps open and three photo cards rise out. Click a photo to unbox it: the 1st lands left of the box, the 2nd right, the 3rd in front. Click it again to put it back. Positions are in `CARD_LAYOUT` in `src/components/Hero.jsx`.
+- **Pause animations:** the toggle under the hero freezes all motion and is remembered for the browser session. If the OS "reduce motion" setting is on, the site starts static.
 - **Accessibility:** skip link, semantic landmarks, alt text, visible focus states, keyboard-friendly mobile menu (Esc closes it).
 - **SEO:** meta description, Open Graph and Twitter tags, JSON-LD `Person` data, favicon.
 
