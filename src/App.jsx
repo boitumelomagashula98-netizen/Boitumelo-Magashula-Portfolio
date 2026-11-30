@@ -19,12 +19,12 @@ export default function App() {
       <Header />
       <main id="main" tabIndex={-1}>
         <Hero />
+        <About />
         <Projects />
         <Experience />
         <Education />
         <TechStack />
         <Certifications />
-        <About />
         <Contact />
       </main>
       <Footer />

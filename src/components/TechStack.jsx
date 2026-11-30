@@ -4,7 +4,7 @@ import SectionHeading from './SectionHeading.jsx'
 
 export default function TechStack() {
   return (
-    <section className="section" id="stack" aria-labelledby="stack-title">
+    <section className="section section--tint" id="stack" aria-labelledby="stack-title">
       <SectionHeading id="stack-title" doodle="brackets">
         Tech stack
       </SectionHeading>

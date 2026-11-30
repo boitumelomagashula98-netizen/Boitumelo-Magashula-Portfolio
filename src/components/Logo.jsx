@@ -7,7 +7,14 @@ export const LOGO_PATH =
 
 export default function Logo({ className = 'logo', title }) {
   return (
-    <svg className={className} viewBox="632 584 948 1038" role={title ? 'img' : undefined} aria-hidden={title ? undefined : true} aria-label={title}>
+    <svg
+      className={className}
+      xmlns="http://www.w3.org/2000/svg"
+      width="31"
+      height="34"
+      viewBox="632 584 948 1038"
+      focusable="false"
+      role={title ? 'img' : undefined} aria-hidden={title ? undefined : true} aria-label={title}>
       <path fillRule="evenodd" fill="currentColor" d={LOGO_PATH} />
     </svg>
   )

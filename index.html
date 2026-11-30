@@ -10,7 +10,12 @@
     />
     <meta name="author" content="Boitumelo Magashula" />
     <meta name="theme-color" content="#ffffff" />
+    <!-- BM logo favicon: SVG adapts to light/dark; PNG/ICO fallbacks for Safari and older browsers. -->
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" media="(prefers-color-scheme: light)" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32-dark.png" media="(prefers-color-scheme: dark)" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 
     <!-- Open Graph / social previews. Set VITE_SITE_URL in .env so the image URL is absolute. -->
     <meta property="og:type" content="website" />

@@ -6,8 +6,8 @@ function Folder() {
     <svg className="footer__folder" viewBox="0 0 440 320" aria-hidden="true">
       <defs>
         <linearGradient id="folder-back" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stopColor="#dd3b89" />
-          <stop offset="1" stopColor="#77204a" />
+          <stop offset="0" stopColor="#3a9ad9" />
+          <stop offset="1" stopColor="#1f5f8f" />
         </linearGradient>
       </defs>
       <path d="M14 46c0-12 6-18 18-18h104c8 0 13 3 17 9l11 15h244c12 0 18 6 18 18v214c0 12-6 18-18 18H32c-12 0-18-6-18-18z" fill="url(#folder-back)" />
@@ -20,8 +20,8 @@ function FolderFront() {
     <svg className="footer__folder-front" viewBox="0 0 440 170" aria-hidden="true">
       <defs>
         <linearGradient id="folder-front-g" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0" stopColor="#ff8ec4" />
-          <stop offset="1" stopColor="#f1cef4" />
+          <stop offset="0" stopColor="#8fd3ff" />
+          <stop offset="1" stopColor="#d9f0ff" />
         </linearGradient>
       </defs>
       <path d="M2 20c0-12 6-18 18-18h400c12 0 18 6 18 18l-10 130c-1 12-7 18-19 18H31c-12 0-18-6-19-18z" fill="url(#folder-front-g)" />

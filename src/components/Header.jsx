@@ -1,10 +1,39 @@
 import { useEffect, useState } from 'react'
 import { nav, site } from '../data/content.js'
 import Logo from './Logo.jsx'
-import MotionToggle from './MotionToggle.jsx'
+
+/** Tracks which section is in view so its nav link can be highlighted. */
+function useActiveSection(ids) {
+  const [active, setActive] = useState(ids[0])
+  useEffect(() => {
+    const els = ids.map((id) => document.getElementById(id)).filter(Boolean)
+    if (!els.length) return
+    const io = new IntersectionObserver(
+      (entries) => {
+        const visible = entries.filter((e) => e.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top)
+        if (visible[0]) setActive(visible[0].target.id)
+      },
+      { rootMargin: '-40% 0px -55% 0px' },
+    )
+    els.forEach((el) => io.observe(el))
+    return () => io.disconnect()
+  }, [ids])
+  return active
+}
+
+const ids = nav.map((n) => n.href.slice(1))
 
 export default function Header() {
   const [open, setOpen] = useState(false)
+  const [scrolled, setScrolled] = useState(false)
+  const active = useActiveSection(ids)
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 8)
+    onScroll()
+    window.addEventListener('scroll', onScroll, { passive: true })
+    return () => window.removeEventListener('scroll', onScroll)
+  }, [])
 
   useEffect(() => {
     if (!open) return
@@ -19,24 +48,26 @@ export default function Header() {
   }, [open])
 
   return (
-    <header className="site-header">
+    <header className="site-header" data-scrolled={scrolled}>
       <div className="frame site-header__inner">
         <a className="site-header__home" href="#top" aria-label={`${site.name}, back to top`} data-cursor-label="Back to top">
           <Logo className="logo site-header__logo" />
+          <span className="site-header__name">{site.name}</span>
         </a>
-        <span className="site-header__name">{site.name}</span>
 
         <nav className="site-header__nav" id="site-nav" aria-label="Main" data-open={open}>
           {nav.map((item) => (
-            <a key={item.href} className="site-header__link" href={item.href} onClick={() => setOpen(false)}>
+            <a
+              key={item.href}
+              className="site-header__link"
+              href={item.href}
+              aria-current={active === item.href.slice(1) ? 'true' : undefined}
+              onClick={() => setOpen(false)}
+            >
               {item.label}
             </a>
           ))}
         </nav>
-
-        <div className="site-header__motion">
-          <MotionToggle />
-        </div>
 
         <button
           type="button"

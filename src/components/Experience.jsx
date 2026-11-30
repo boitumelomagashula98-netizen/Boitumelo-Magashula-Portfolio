@@ -6,7 +6,7 @@ import SectionHeading from './SectionHeading.jsx'
 
 export default function Experience() {
   return (
-    <section className="section" id="experience" aria-labelledby="experience-title">
+    <section className="section section--tint" id="experience" aria-labelledby="experience-title">
       <SectionHeading id="experience-title" doodle="briefcase" sub="Where I've designed, built and led">
         Experience
       </SectionHeading>

@@ -4,7 +4,7 @@ import SectionHeading from './SectionHeading.jsx'
 
 export default function About() {
   return (
-    <section className="section" id="about" aria-labelledby="about-title">
+    <section className="section section--tint" id="about" aria-labelledby="about-title">
       <SectionHeading id="about-title" doodle="smile">
         About
       </SectionHeading>
