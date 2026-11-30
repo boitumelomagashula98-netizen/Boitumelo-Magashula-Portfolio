@@ -50,6 +50,8 @@ Images live in `public/` and are referenced from the site root (`public/images/x
 - **Project screenshots:** `public/images/projects/`. Use 16:10 (e.g. 1600×1000). The top of the image is kept when cropping.
   The Tshwane Bus, Biometric and Timetable images are SVG mock-ups drawn from the Figma designs. Replace them with real screenshots and update `image:` in `content.js`.
 - **Social preview:** `public/og-image.jpg` (1200×630).
+- **Logo:** the BM monogram is a vector in [`src/components/Logo.jsx`](src/components/Logo.jsx). It uses `currentColor`, so set `--logo-color` to change it (black by default, `#fff` on dark surfaces).
+- **Favicon:** [`public/favicon.svg`](public/favicon.svg) uses the same path. It is black in a light browser theme and white in a dark one.
 
 Prefer **WebP** for photos. To convert, use [squoosh.app](https://squoosh.app) or run `npx sharp-cli -i photo.jpg -o photo.webp`.
 

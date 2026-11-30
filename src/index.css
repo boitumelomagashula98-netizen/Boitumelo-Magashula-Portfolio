@@ -111,16 +111,29 @@ a {
   height: var(--header-h);
   padding-left: 16px;
 }
+/* BM logo: black on the light page. Flip --logo-color to #fff on any dark surface. */
+.logo {
+  display: block;
+  color: var(--logo-color, #000);
+}
 .site-header__home {
   display: grid;
   place-items: center;
   min-width: 44px;
   min-height: 44px;
-  transform: rotate(-2deg);
   transition: transform 0.35s var(--ease-pop);
 }
 .site-header__home:hover {
-  transform: rotate(6deg) scale(1.06);
+  transform: rotate(-4deg) scale(1.08);
+}
+.site-header__logo {
+  width: auto;
+  height: 34px;
+}
+@media (width < 1024px) {
+  .site-header__logo {
+    height: 28px;
+  }
 }
 .site-header__name {
   margin-left: 10px;

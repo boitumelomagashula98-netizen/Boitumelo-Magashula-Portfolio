@@ -1,18 +1,7 @@
 import { useEffect, useState } from 'react'
 import { nav, site } from '../data/content.js'
+import Logo from './Logo.jsx'
 import MotionToggle from './MotionToggle.jsx'
-
-function Monogram() {
-  return (
-    <svg width="40" height="40" viewBox="0 0 64 64" aria-hidden="true">
-      <rect x="5" y="5" width="54" height="54" rx="16" fill="#e7ff7d" stroke="#1f2328" strokeWidth="3" />
-      <text x="32" y="44" textAnchor="middle" fontFamily="'Averia Serif Libre', Georgia, serif" fontSize="34" fontStyle="italic" fill="#1f2328">
-        b
-      </text>
-      <circle cx="47" cy="17" r="5" fill="#ff5151" />
-    </svg>
-  )
-}
 
 export default function Header() {
   const [open, setOpen] = useState(false)
@@ -33,7 +22,7 @@ export default function Header() {
     <header className="site-header">
       <div className="frame site-header__inner">
         <a className="site-header__home" href="#top" aria-label={`${site.name}, back to top`} data-cursor-label="Back to top">
-          <Monogram />
+          <Logo className="logo site-header__logo" />
         </a>
         <span className="site-header__name">{site.name}</span>
 
