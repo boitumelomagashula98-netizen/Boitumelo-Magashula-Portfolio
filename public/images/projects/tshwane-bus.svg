@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="1600" height="1000" fill="#d9ecf7"/>
+  <rect x="0" y="0" width="1600" height="90" fill="#0f3d5c"/>
+  <text x="40" y="60" font-size="40" font-weight="800" fill="#fff">Tshwane<tspan fill="#f5a524">Ride</tspan></text>
+  <rect x="330" y="30" width="110" height="36" rx="6" fill="#f5a524"/><circle cx="352" cy="70" r="7" fill="#0f3d5c"/><circle cx="420" cy="70" r="7" fill="#0f3d5c"/>
+  <circle cx="1355" cy="45" r="20" fill="#fff"/><text x="1390" y="56" font-size="30" font-weight="700" fill="#fff">Alex Dean</text>
+  <rect x="0" y="90" width="290" height="910" fill="#0f3d5c"/>
+  <rect x="0" y="100" width="290" height="70" fill="#c3d2da"/>
+  <g font-size="28" font-weight="700" fill="#fff"><text x="38" y="146" fill="#0b1b24">Dashboard</text><text x="38" y="222">Top up</text><text x="38" y="290">Transactions</text><text x="38" y="360">My card</text><text x="38" y="430">Lost item</text><text x="38" y="500">Profile settings</text><text x="70" y="830">Log out</text></g>
+  <rect x="290" y="90" width="1310" height="790" fill="#effcf9"/>
+  <text x="380" y="235" font-size="62" font-weight="800" fill="#0b2e2e">Good afternoon, Alex</text>
+  <text x="380" y="290" font-size="30" fill="#555">Welcome back, here is what is happening with your account.</text>
+  <rect x="395" y="350" width="1150" height="420" rx="40" fill="#fff" stroke="#3ade8f" stroke-width="5"/>
+  <rect x="795" y="385" width="46" height="32" rx="5" fill="none" stroke="#111" stroke-width="4"/><line x1="795" y1="396" x2="841" y2="396" stroke="#111" stroke-width="4"/>
+  <text x="860" y="415" font-size="38" font-weight="800" fill="#0b2e2e">My card details</text>
+  <g font-size="32"><text x="455" y="515" fill="#555">Card number</text><text x="735" y="515" font-weight="800">***** 6789</text><text x="1040" y="515" fill="#555">Card Balance</text><text x="1340" y="515" font-weight="800">R65.00</text>
+  <text x="455" y="590" fill="#555">Status</text><text x="735" y="590" font-weight="800">Active</text></g>
+  <circle cx="545" cy="680" r="27" fill="none" stroke="#3ade8f" stroke-width="5"/><text x="537" y="693" font-size="34" font-weight="800" fill="#3ade8f">i</text>
+  <rect x="615" y="645" width="880" height="70" rx="12" fill="#3ade8f"/>
+  <text x="1055" y="690" font-size="28" font-weight="700" text-anchor="middle" fill="#0b1b24">Your balance is good. You are covered for a local trip</text>
+  <rect x="290" y="880" width="1310" height="120" fill="#0f3d5c"/>
+  <text x="945" y="950" font-size="28" text-anchor="middle" fill="#fff">© 2026 TshwaneRide. All rights reserved</text>
+</svg>

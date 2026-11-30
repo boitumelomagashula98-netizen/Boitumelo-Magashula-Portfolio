@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="1600" height="1000" fill="#fff8ef"/>
+  <rect x="70" y="60" width="1460" height="880" rx="36" fill="#fff" stroke="#f1e4d0" stroke-width="3"/>
+  <text x="130" y="150" font-size="52" font-weight="800" fill="#2b2118">My timetable</text>
+  <text x="130" y="195" font-size="24" fill="#8a7a66">Week 14 · 30 Nov to 4 Dec</text>
+  <rect x="1180" y="105" width="140" height="56" rx="28" fill="#f5a524"/><text x="1250" y="142" font-size="22" font-weight="700" text-anchor="middle" fill="#2b2118">Week</text>
+  <rect x="1335" y="105" width="140" height="56" rx="28" fill="#fff" stroke="#f1e4d0" stroke-width="3"/><text x="1405" y="142" font-size="22" text-anchor="middle" fill="#8a7a66">Month</text>
+  <g font-size="22" font-weight="700" fill="#2b2118" text-anchor="middle"><text x="360" y="265">MON</text><text x="610" y="265">TUE</text><text x="860" y="265">WED</text><text x="1110" y="265">THU</text><text x="1360" y="265">FRI</text></g>
+  <g font-size="20" fill="#b3a28c"><text x="130" y="330">07:30</text><text x="130" y="470">09:30</text><text x="130" y="610">11:30</text><text x="130" y="750">13:30</text><text x="130" y="880">15:30</text></g>
+  <g stroke="#f4ebdd" stroke-width="2"><line x1="230" y1="300" x2="1480" y2="300"/><line x1="230" y1="440" x2="1480" y2="440"/><line x1="230" y1="580" x2="1480" y2="580"/><line x1="230" y1="720" x2="1480" y2="720"/><line x1="230" y1="850" x2="1480" y2="850"/></g>
+  <g font-size="21" font-weight="700">
+    <rect x="250" y="315" width="220" height="180" rx="18" fill="#ffe3b3"/><text x="270" y="355" fill="#7a4a00">Bus T1 Route</text><text x="270" y="385" font-weight="400" fill="#7a4a00">07:30 to 09:00</text>
+    <rect x="500" y="460" width="220" height="120" rx="18" fill="#cfe9ff"/><text x="520" y="500" fill="#0f3d5c">Stand-up</text>
+    <rect x="750" y="315" width="220" height="250" rx="18" fill="#d9f7e6"/><text x="770" y="355" fill="#14532d">Design review</text><text x="770" y="385" font-weight="400" fill="#14532d">Figma · Panel</text>
+    <rect x="1000" y="600" width="220" height="130" rx="18" fill="#f8d7ef"/><text x="1020" y="640" fill="#77204a">Retro</text>
+    <rect x="1250" y="400" width="220" height="200" rx="18" fill="#ffe3b3"/><text x="1270" y="440" fill="#7a4a00">Build sprint</text>
+    <rect x="250" y="740" width="220" height="100" rx="18" fill="#cfe9ff"/><text x="270" y="780" fill="#0f3d5c">Lecture</text>
+  </g>
+</svg>

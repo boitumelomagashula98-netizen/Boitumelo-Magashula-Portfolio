@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="1600" height="1000" fill="#e7e7e7"/>
+  <rect width="390" height="1000" fill="#0079c4"/>
+  <rect x="12" y="20" width="366" height="60" rx="10" fill="#fff"/>
+  <g font-size="34" fill="#fff"><text x="88" y="62" fill="#111">Dashboard</text><text x="88" y="130">Clock in</text><text x="88" y="200">Clock out</text><text x="88" y="265">My history</text><text x="88" y="330">Reports</text><text x="88" y="395">Profile</text><text x="105" y="955">Log out</text></g>
+  <rect x="390" width="1210" height="90" fill="#fff"/>
+  <circle cx="450" cy="45" r="24" fill="none" stroke="#0079c4" stroke-width="9"/><rect x="438" y="35" width="12" height="35" fill="#111"/>
+  <text x="488" y="55" font-size="28" font-weight="700" fill="#0079c4">Prime<tspan fill="#c8102e">Oak</tspan></text>
+  <circle cx="1290" cy="45" r="15" fill="none" stroke="#111" stroke-width="3"/><text x="1320" y="55" font-size="26">Boitumelo Magashula</text>
+  <text x="445" y="200" font-size="54" font-weight="800" fill="#111">Employee Dashboard</text>
+  <text x="447" y="240" font-size="26" fill="#555">Welcome back, Boitumelo</text>
+  <g font-size="26" fill="#111">
+    <rect x="445" y="295" width="340" height="130" rx="26" fill="#fff"/><circle cx="525" cy="360" r="40" fill="none" stroke="#22b14c" stroke-width="6"/><path d="M525 335v25h18" stroke="#111" stroke-width="5" fill="none"/><text x="610" y="345">Clocked in</text><text x="615" y="395" font-size="36">08:00</text>
+    <rect x="840" y="295" width="340" height="130" rx="26" fill="#fff"/><circle cx="920" cy="345" r="18" fill="#0079c4"/><rect x="890" y="370" width="62" height="30" rx="10" fill="#0079c4"/><text x="1010" y="345">Hours worked</text><text x="1030" y="395" font-size="36">30 Hrs</text>
+    <rect x="1235" y="295" width="340" height="130" rx="26" fill="#fff"/><rect x="1280" y="325" width="70" height="66" rx="10" fill="none" stroke="#111" stroke-width="6"/><text x="1395" y="345">Leave days</text><text x="1430" y="395" font-size="36">11</text>
+  </g>
+  <rect x="445" y="460" width="1130" height="470" rx="26" fill="#fff"/>
+  <text x="1010" y="530" font-size="34" font-weight="700" fill="#111" text-anchor="middle">Touch sensor to clock in</text>
+  <rect x="890" y="580" width="240" height="250" rx="40" fill="none" stroke="#b5b5b5" stroke-width="5"/>
+  <g fill="none" stroke="#4f8287" stroke-width="5" stroke-linecap="round">
+    <path d="M950 760c-15-60 0-130 60-130s75 70 60 130"/><path d="M965 770c-10-50 0-110 45-110s55 60 45 110"/><path d="M982 780c-5-40 0-90 28-90s33 50 28 90"/><path d="M1000 790c0-30-5-65 10-65s10 35 10 65"/><path d="M935 720c0-80 25-125 75-125s75 45 75 125"/>
+  </g>
+</svg>
